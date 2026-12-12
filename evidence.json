@@ -1,0 +1,209 @@
+{
+  "monthly": [
+    {
+      "period": "2026-01",
+      "published": "2026-02-10",
+      "url": "https://www.mediatek.com/hubfs/MediaTek%20Assets/Pdfs/Monthly%20Reports/2026/Monthly%20Sales%20Revenue%20January%2c%202026.pdf",
+      "sales": 46977,
+      "prior": 51144,
+      "yoy": -8.15,
+      "previous": 51266,
+      "mom": -8.37,
+      "ytd": 46977,
+      "ytdPrior": 51144,
+      "ytdYoy": -8.15
+    },
+    {
+      "period": "2026-02",
+      "published": "2026-03-10",
+      "url": "https://www.mediatek.com/hubfs/MediaTek%20Assets/Pdfs/Monthly%20Reports/2026/Monthly%20Sales%20Revenue%20February%2c%202026.pdf",
+      "sales": 38954,
+      "prior": 46172,
+      "yoy": -15.63,
+      "previous": 46977,
+      "mom": -17.08,
+      "ytd": 85931,
+      "ytdPrior": 97316,
+      "ytdYoy": -11.7
+    },
+    {
+      "period": "2026-03",
+      "published": "2026-04-10",
+      "url": "https://www.mediatek.com/hubfs/MediaTek%20Assets/Pdfs/Monthly%20Reports/2026/Monthly%20Sales%20Revenue%20March%2c%202026.pdf",
+      "sales": 63219,
+      "prior": 55996,
+      "yoy": 12.9,
+      "previous": 38954,
+      "mom": 62.29,
+      "ytd": 149151,
+      "ytdPrior": 153312,
+      "ytdYoy": -2.71
+    },
+    {
+      "period": "2026-04",
+      "published": "2026-05-08",
+      "url": "https://www.mediatek.com/hubfs/MediaTek%20Assets/Pdfs/Monthly%20Reports/2026/Monthly%20Sales%20Revenue%20April%2c%202026.pdf",
+      "sales": 46737,
+      "prior": 48754,
+      "yoy": -4.14,
+      "previous": 63219,
+      "mom": -26.07,
+      "ytd": 195887,
+      "ytdPrior": 202067,
+      "ytdYoy": -3.06
+    },
+    {
+      "period": "2026-05",
+      "published": "2026-06-10",
+      "url": "https://www.mediatek.com/hubfs/MediaTek%20Assets/Pdfs/Monthly%20Reports/2026/Monthly%20Sales%20Revenue%20May%2c%202026.pdf",
+      "sales": 47434,
+      "prior": 45181,
+      "yoy": 4.99,
+      "previous": 46737,
+      "mom": 1.49,
+      "ytd": 243321,
+      "ytdPrior": 247247,
+      "ytdYoy": -1.59
+    },
+    {
+      "period": "2026-06",
+      "published": "2026-07-10",
+      "url": "https://www.mediatek.com/hubfs/MediaTek%20Assets/Pdfs/Monthly%20Reports/2026/Monthly%20Sales%20Revenue%20June%2c%202026.pdf",
+      "sales": 58012,
+      "prior": 56434,
+      "yoy": 2.8,
+      "previous": 47434,
+      "mom": 22.3,
+      "ytd": 301333,
+      "ytdPrior": 303681,
+      "ytdYoy": -0.77
+    },
+    {
+      "period": "2026-07",
+      "published": "2026-08-10",
+      "url": "https://www.mediatek.com/hubfs/MediaTek%20Assets/Pdfs/Monthly%20Reports/2026/Monthly%20Sales%20Revenue%20July%2c%202026.pdf",
+      "sales": 48475,
+      "prior": 43220,
+      "yoy": 12.16,
+      "previous": 58012,
+      "mom": -16.44,
+      "ytd": 349808,
+      "ytdPrior": 346901,
+      "ytdYoy": 0.84
+    },
+    {
+      "period": "2026-08",
+      "published": "2026-09-10",
+      "url": "https://www.mediatek.com/hubfs/MediaTek%20Assets/Pdfs/Monthly%20Reports/2026/Monthly%20Sales%20Revenue%20August%2c%202026.pdf",
+      "sales": 64183,
+      "prior": 44547,
+      "yoy": 44.08,
+      "previous": 48475,
+      "mom": 32.41,
+      "ytd": 413991,
+      "ytdPrior": 391448,
+      "ytdYoy": 5.76
+    },
+    {
+      "period": "2026-09",
+      "published": "2026-10-08",
+      "url": "https://www.mediatek.com/hubfs/MediaTek%20Assets/Pdfs/Monthly%20Reports/2026/Monthly%20Sales%20Revenue%20September%2c%202026.pdf",
+      "sales": 55399,
+      "prior": 54330,
+      "yoy": 1.97,
+      "previous": 64183,
+      "mom": -13.69,
+      "ytd": 469391,
+      "ytdPrior": 445778,
+      "ytdYoy": 5.3
+    },
+    {
+      "period": "2026-10",
+      "published": "2026-11-10",
+      "url": "https://www.mediatek.com/hubfs/MediaTek-Assets/Pdfs/Monthly%20Reports/2026/Monthly%20Sales%20Revenue%20October%2c%202026.pdf",
+      "sales": 55026,
+      "prior": 52026,
+      "yoy": 5.77,
+      "previous": 55399,
+      "mom": -0.67,
+      "ytd": 524417,
+      "ytdPrior": 497804,
+      "ytdYoy": 5.35
+    },
+    {
+      "period": "2026-11",
+      "published": "2026-12-10",
+      "url": "https://www.mediatek.com/hubfs/MediaTek-Assets/Pdfs/Monthly%20Reports/2026/Monthly%20Sales%20Revenue%20November%2c%202026.pdf",
+      "sales": 71505,
+      "prior": 46896,
+      "yoy": 52.48,
+      "previous": 55026,
+      "mom": 29.95,
+      "ytd": 595922,
+      "ytdPrior": 544700,
+      "ytdYoy": 9.4
+    }
+  ],
+  "annual": [
+    {
+      "period": "2023",
+      "published": "2024-01-31",
+      "url": "https://www.mediatek.com/hubfs/MediaTek%20Assets/Pdfs/Quarterly%20Earnings%20Release/2023/Quarterly%20Earnings%20Release-2023Q4/Press-Release.pdf",
+      "sales": 433446,
+      "prior": 548796,
+      "yoy": -21.0,
+      "gross": 207367,
+      "operating": 71800,
+      "rd": 111385
+    },
+    {
+      "period": "2024",
+      "published": "2025-02-07",
+      "url": "https://www.mediatek.com/hubfs/MediaTek%20Assets/Pdfs/Quarterly%20Earnings%20Release/2024/Quarterly%20Earnings%20Release-2024Q4/Press-Release.pdf",
+      "sales": 530586,
+      "prior": 433446,
+      "yoy": 22.4,
+      "gross": 263386,
+      "operating": 102412,
+      "rd": 131993
+    },
+    {
+      "period": "2025",
+      "published": "2026-02-04",
+      "url": "https://www.mediatek.com/hubfs/MediaTek%20Assets/Pdfs/Quarterly%20Earnings%20Release/2025/Quarterly%20Earnings%20Release-2025Q4/Press%20Release.pdf",
+      "sales": 595966,
+      "prior": 530586,
+      "yoy": 12.3,
+      "gross": 283080,
+      "operating": 103470,
+      "rd": 148306
+    }
+  ],
+  "quarterly": [
+    {
+      "period": "2026-Q3",
+      "published": "2026-10-30",
+      "url": "https://www.mediatek.com/hubfs/MediaTek-Assets/Pdfs/Quarterly%20Earnings%20Release/2026/Quarterly%20Earnings%20Release-2026Q3/Press%20Release.pdf",
+      "sales": 168058,
+      "prior": 142097,
+      "yoy": 18.3,
+      "gross": 77848,
+      "operating": 27102,
+      "rd": 42237,
+      "assets": 966505,
+      "assetsPrior": 687852,
+      "equity": 474212,
+      "equityPrior": 428544
+    }
+  ],
+  "material": [
+    {
+      "period": "2026-12-10",
+      "published": "2026-12-10",
+      "time": "16:56:08",
+      "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
+      "dividend": 1522.967289,
+      "subject": "代重要子公司立錡科技股份有限公司公告董事會決議分派股利"
+    }
+  ]
+}
