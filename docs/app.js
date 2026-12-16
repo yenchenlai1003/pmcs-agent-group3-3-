@@ -385,6 +385,13 @@ function aboutPage() {
       <figure class="team-photo">
         <img src="./assets/group-photo.jpg" width="1206" height="904" loading="lazy" decoding="async" alt="${tr('第三組組員合照','Group 3 team photo')}">
       </figure>
+      <section>
+        <h3>${tr('課程心得','Course reflection')}</h3>
+        <p class="copy">${tr(
+          '透過本課程讓我更加了解AI的使用方法例如KB.md PRD.MD等等以及PM/PJM兩種職位之間不同的差別。同時我也了解不懂的東西透過不斷摸索與學習自然而然就會更加了解。',
+          'This course helped me better understand how to use AI through tools such as KB.md and PRD.MD, and how the PM and PJM roles differ. I also learned that when something is unfamiliar, I can understand it better by continuing to explore and learn.'
+        )}</p>
+      </section>
     </section></div>`;
 }
 function conclusionsPage() {
