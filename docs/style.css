@@ -102,6 +102,8 @@ input,select{width:100%;min-width:0;border:1px solid var(--line);background:var(
 .copy{color:var(--muted);margin:8px 0;font-size:13px}.copy strong{color:var(--text)}
 .card h3{font-size:16px;margin:7px 0}.card .eyebrow{font-size:10px;letter-spacing:.8px}
 .table-wrap{overflow:auto;margin-top:12px}
+.team-photo{margin:16px 0 0;max-width:720px}
+.team-photo img{display:block;width:100%;height:auto;border-radius:8px}
 table{width:100%;border-collapse:collapse;text-align:left;font-size:13px}
 th,td{padding:10px;border-bottom:1px solid var(--line-soft);vertical-align:top}
 th{color:var(--muted);font-size:11px}td{min-width:100px}td:first-child{color:var(--text);font-weight:700}

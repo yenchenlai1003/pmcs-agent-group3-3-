@@ -382,6 +382,9 @@ function aboutPage() {
     </div>
     <section class="card"><h2>${tr('小組成員','Team members')}</h2>
       <div class="table-wrap" tabindex="0"><table><thead><tr>${[tr('中文姓名','Chinese name'),tr('英文姓名','English name'),tr('角色','Role')].map(x=>`<th scope="col">${x}</th>`).join('')}</tr></thead><tbody>${roster}</tbody></table></div>
+      <figure class="team-photo">
+        <img src="./assets/group-photo.jpg" width="1206" height="904" loading="lazy" decoding="async" alt="${tr('第三組組員合照','Group 3 team photo')}">
+      </figure>
     </section></div>`;
 }
 function conclusionsPage() {
