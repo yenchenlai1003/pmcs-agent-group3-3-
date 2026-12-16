@@ -368,7 +368,12 @@ function sourcesPage() {
   <p class="note">${tr('比較同名指標前，請確認財務期間、幣別、單位與業務範圍一致。','Check that financial periods, currencies, units and business scopes match before comparing figures.')}</p></section></div>`;
 }
 function aboutPage() {
-  const roster=project.members.map(member=>`<tr><th scope="row">${escape(member.zh)}</th><td>${escape(member.en)}</td><td>${escape(local(member.role))}</td></tr>`).join('');
+  const roster=project.members.map(member=>`
+    <tr>
+      <th scope="row">${escape(member.zh)}</th>
+      <td>${escape(member.en)}${member.videoUrl?` · ${ext(member.videoUrl,'YouTube')}`:''}</td>
+      <td>${escape(local(member.role))}</td>
+    </tr>`).join('');
   return heading('about',tr('PMCS-EMI 期末專案｜聯發科與台灣 IC 設計公司','PMCS-EMI final project · MediaTek and its Taiwan IC design peers'))+`
     <div class="stack"><div class="content-grid project-columns">
       <article class="card"><h2>${tr('研究目標','Research goal')}</h2><p class="copy">${tr('以可追溯的公開資料，對照聯發科、瑞昱與聯詠的營運表現，以及連網和顯示應用的競爭。','Use traceable public sources to compare MediaTek, Realtek and Novatek on financial performance and overlap in connectivity and display applications.')}</p></article>
