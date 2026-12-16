@@ -28,8 +28,8 @@ export const pageNarration = {
     "Use the glossary to look up financial and semiconductor terms, such as gross margin, operating margin or system on a chip. Search in Chinese or English, and follow a definition’s link to see the term used in the analysis."
   ],
   "appendix": [
-    "作品附錄列出資料更新日期、原始資料、人工覆核狀態和人工智慧使用方式。可重現的核對案例用瑞昱全年營收減掉前三季累計，算出二零二五年第四季單季營收。兩個財報連結會帶你到原始頁碼。",
-    "The appendix lists the data update date, primary sources, review status and use of artificial intelligence. Its worked example calculates Realtek’s fourth-quarter 2025 revenue by subtracting the nine-month total from annual revenue. Both document links include the original page numbers."
+    "作品附錄列出資料更新日期、原始資料和人工智慧使用方式。你也可以在這裡查看作品的學習歷程與小組覆核狀態。",
+    "The appendix lists the data update date, primary sources and use of artificial intelligence. It also describes the project’s learning journey and team review status."
   ],
   "sources": [
     "資料與方法頁收錄公司投資人關係、證交所和公開資訊觀測站等資料入口。比較財務數值時，要先核對季度、合併範圍、幣別和單位。原始報表也可以從財務儀表板各季度的明細連結開啟。",

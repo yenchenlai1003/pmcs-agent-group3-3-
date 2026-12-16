@@ -243,7 +243,6 @@ th{color:var(--muted);font-size:11px}td{min-width:100px}td:first-child{color:var
 .guide-transcript{border-top:1px solid var(--line-soft);padding-top:8px}
 .appendix-steps{padding-inline-start:21px}
 .appendix-steps li+li{margin-top:7px}
-.audit-formula{display:inline-block;padding:6px 9px;border:1px solid var(--line);border-radius:7px;background:var(--input);font:600 13px var(--mono)}
 @media(max-width:620px){
   .glossary-entry{grid-template-columns:1fr;gap:4px}
   .glossary-entry dd>a{margin-left:0}

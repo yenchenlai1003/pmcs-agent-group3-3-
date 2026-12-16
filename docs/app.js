@@ -408,15 +408,10 @@ function guidePage() {
     </section>`;
 }
 function appendixPage() {
-  const realtekQ4=peerQuarters.find(row=>row.period==='2025-Q4').realtek;
   return heading('appendix',tr('查看資料如何整理、AI 用在哪裡，以及結論如何回到原始報表。','See how the data was prepared, where AI was used and how findings trace back to primary reports.'))+`
     <div class="stack">
       <section class="card"><h2>${tr('資料來源與更新','Sources and update date')}</h2><p class="copy">${dateStamp()} · ${tr('財務比較涵蓋 2025 Q3 至 2026 Q3，採新臺幣百萬元及合併財報。產品比較採各公司官網規格。','Peer financial data covers 2025 Q3 to 2026 Q3, using consolidated results in NT$ millions. Product comparisons use company specifications.')}</p>
         <p class="copy">${ext('./evidence.json',tr('聯發科財務資料檔','MediaTek data file'))} · ${ext('./peer-financials.js',tr('同業財務資料檔','Peer data file'))} · <a class="source-link" href="#sources">${tr('來源清單','Source directory')}</a></p></section>
-      <section class="card"><h2>${tr('可重現的核對案例','Reproducible cross-check')}</h2><p class="copy">${tr('瑞昱 2025 Q4 合併營收，以全年營業收入減前三季累計，兩份原表的單位都是新臺幣千元。','Realtek Q4 2025 consolidated revenue is annual operating revenue minus the nine-month total. Both source tables report NT$ thousands.')}</p>
-        <p class="audit-formula">122,706,372 − 96,427,898 = 26,278,474</p>
-        <p class="copy">${ext(realtekQ4.url+'#page=9',tr('瑞昱全年財報，第 9 頁','Realtek annual report, page 9'))} · ${ext(realtekQ4.comparisonUrl+'#page=6',tr('瑞昱第三季財報，第 6 頁','Realtek Q3 report, page 6'))}</p>
-      </section>
       <section class="card"><h2>${tr('AI 使用揭露與版權','AI use and credits')}</h2>
         <p class="copy">${tr('本專案使用 OpenAI Codex 協助網站程式、雙語草稿、資料清理、計算與測試。首頁晶片示意圖使用 OpenAI ImageGen。語音錄音使用 Microsoft Edge 語音合成。','OpenAI Codex assisted with implementation, bilingual drafting, data preparation, calculations and testing. The homepage chip illustration was generated with OpenAI ImageGen. The recorded tour uses Microsoft Edge text-to-speech.')}</p>
         <p class="copy">${tr('財報與產品資料的權利歸原權利人。本站引用公開數值、以自製圖表呈現，並連回原始文件供核對。','Rights in financial reports and product information belong to their respective owners. This site cites public figures, uses custom charts and links back to primary documents.')}</p>
