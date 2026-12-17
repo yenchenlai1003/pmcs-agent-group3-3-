@@ -45,7 +45,7 @@ const sections = {
   sources: {icon:'book', label:['資料與方法','Sources & methods']},
   about: {icon:'info', label:['關於專案','About']},
 };
-let lang = stored('pmcs-lang', 0);
+let lang = stored('pmcs-lang', 1);
 let data;
 let chartMode = 'monthly';
 let peerMetric = 'growth';
@@ -65,6 +65,8 @@ const dateStamp = () => `${tr('資料更新','Data updated')} <time datetime="${
 
 function drawShell(page) {
   document.documentElement.lang = tr('zh-Hant','en');
+  document.title = tr('PMCS Agent · 聯發科','PMCS Agent · MediaTek');
+  document.querySelector('.skip').textContent = tr('跳至主要內容','Skip to content');
   document.querySelector('#sidebar').innerHTML = `
     <a class="brand" href="#overview"><span class="brand-mark">${icon('chip')}</span><span><strong>PMCS Agent</strong><small>${tr('企業競爭情報','COMPANY INTELLIGENCE')}</small></span></a>
     <div class="nav-label">${tr('研究工作區','Research')}</div>
